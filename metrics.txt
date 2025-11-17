@@ -1,0 +1,3 @@
+FFNN accuracy: 93.96%
+SVM accuracy : 75.69%
+Mean EER     : 2.59%

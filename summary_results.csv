@@ -1,0 +1,2 @@
+FFNN_Acc_%,Mean_EER_%,SVM_Acc_%,Session_F2M_Acc_%,Session_M2F_Acc_%
+93.96,2.59,75.69,74.51,79.29
