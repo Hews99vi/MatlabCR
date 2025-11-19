@@ -1,5 +1,3 @@
-
-
 clc; clear; close all;
 disp('🚀 Starting full pipeline execution...');
 
@@ -34,12 +32,21 @@ session_split;
 disp('Step 8: Evaluating cross-session (M→F)...');
 session_split_reverse;
 
-%% 8. Summary
-disp('Step 9: Compiling summary metrics...');
+%% 8. Optimization tables (NEW)
+disp('Step 9: Generating optimisation tables...');
+make_table_before_after;        % before/after + K-fold, per domain
+make_table_hidden_layers;       % hidden layer tuning results
+make_table_feature_percentages; % feature percentage comparison
+
+%% 9. Summary
+disp('Step 10: Compiling summary metrics...');
 make_summary;
 
 disp('✅ All steps completed successfully! Results saved in:');
 disp('   - summary_results.csv');
 disp('   - per_user_metrics_session_F2M.csv');
 disp('   - per_user_metrics_session_M2F.csv');
+disp('   - table_before_after_domains.csv');
+disp('   - table_hidden_layers.csv');
+disp('   - table_feature_percentages.csv');
 disp('   - confusion / FAR-FRR plots in Dataset folder.');
